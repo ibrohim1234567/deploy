@@ -1,0 +1,25 @@
+body {
+    background-color: aliceblue;
+}
+
+.sarlavha {
+    text-align: center;
+}
+
+.xizmat {
+    background-color: antiquewhite;
+    width: 1000px;
+    padding: 30px;
+    display: flex;
+    margin: 30px auto;
+    justify-content: space-between;
+    border-radius: 30px;
+    gap: 40px;
+}
+
+img{
+    border-radius: 15px;
+    width: 270px;
+    height: 240px;
+}
+

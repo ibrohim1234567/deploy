@@ -1,0 +1,37 @@
+body {
+    background-color: aliceblue;
+}
+.section {
+    background-color: aquamarine;
+    width: 1100px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 20px
+}
+.section1 {
+    background-color: aquamarine;
+    margin: 30px auto;
+    justify-content: space-between;
+    display: flex;
+   gap: 40px;
+}
+.modul {
+    background-color: rosybrown;
+    width: 350px;
+    padding: 30px;
+    border-radius: 30px;
+
+}
+.section {
+    background-color: aquamarine;
+    width: 1100px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 20px
+
+}
+
+
+img{
+    border-radius: 20px;
+}

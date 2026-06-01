@@ -1,0 +1,23 @@
+.footer {
+    padding: 56px 0;
+    background-color: #f8f8f8;
+} 
+.footer_container {
+    width: 1100px;
+    margin: 0 auto;
+}
+.footer_top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+.footer_social-link {
+    font-size: 22px;
+    color: #252420;
+}
+.footer_liner {
+    background-color: #252420;
+    height: 2px;
+    margin-bottom: 64px;
+}
